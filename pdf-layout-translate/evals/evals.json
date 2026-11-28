@@ -1,0 +1,17 @@
+{
+  "skill_name": "pdf-layout-translate",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Translate this 1-page math-heavy lecture slide PDF into Turkish while preserving exact layout, colors, equations, bullets, vector plots, and localizing the header banner and graph axis label. Save the result to outputs/translated.pdf with zero overlap or missing characters.",
+      "expected_output": "1-page Turkish PDF matching original dimensions with translated headings, inline math prose, localized shared header banner and graph label, preserved symbol bullets/checkmarks, no ghost text over any occluded cover rectangle, and zero text overlap or U+FFFD replacement characters.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Translate this 1-page visual presentation PDF into Turkish preserving exact formatting and layout. Localize the text inside the embedded diagram image and header banner, keep all colored bullet highlights intact, and ensure zero overlap between the text column and the diagram.",
+      "expected_output": "1-page Turkish PDF preserving scatter-plot callouts, multi-colored narrow bullet column, cleanly localized raster diagram labels and shared header banner, intact vector graphics and footers, and zero overlapping or clipped text.",
+      "files": []
+    }
+  ]
+}

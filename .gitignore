@@ -1,0 +1,42 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local translation working directories & outputs
+work/
+outputs/
+tmp/
+temp/
+
+# Prevent accidentally committing user/copyrighted PDFs, review PNGs, or extracted fonts
+# (Use `git add -f` if you intentionally add a public asset such as a README screenshot)
+*.pdf
+*.png
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
